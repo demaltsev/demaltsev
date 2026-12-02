@@ -1,5 +1,3 @@
-![Header](https://github.com/demaltsev/demaltsev/blob/main/asserts/quote.png)
-
 ## 👋 Hello!
 
 ## I am a QA Auto Engineer with proficiency in functional testing (manual) and autotesting. I am a responsible and purposeful person, easy involve in working process.
